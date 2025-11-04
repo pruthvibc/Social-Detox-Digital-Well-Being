@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Detox & Well-Being</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Digital Detox & Well-Being</h1>
+        <p>Disconnect to reconnect 💚</p>
+        <button id="darkModeBtn">Toggle Dark Mode</button>
+    </header>
+
+    <main>
+        <!-- Screen Time Tracker -->
+        <section class="tracker">
+            <h2>Track Your Screen Time ⏰</h2>
+            <input type="number" id="hours" placeholder="Enter hours used today">
+            <button onclick="checkUsage()">Check</button>
+            <p id="result" style="font-weight:bold; margin-top:10px;"></p>
+
+            <!-- Screen Time Graph -->
+            <canvas id="screenChart" width="400" height="200" style="margin-top:20px;"></canvas>
+        </section>
+
+        <!-- Motivational Quotes -->
+        <section class="quotes">
+            <h2>Motivational Quote</h2>
+            <button onclick="showQuote()">Show Quote</button>
+            <p id="quote" style="padding:10px; border-radius:8px; font-weight:bold;"></p>
+        </section>
+
+        <!-- Focus Timer -->
+        <section class="focus-timer">
+            <h2>Focus Timer ⏱️</h2>
+            <p>Set a focus time and stay distraction-free!</p>
+            <input type="number" id="minutes" placeholder="Enter minutes (e.g., 25)">
+            <button onclick="startTimer()">Start Focus</button>
+
+            <!-- Progress bar for timer -->
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <p id="timer-display"></p>
+        </section>
+
+        <!-- To-Do List with Reminders -->
+        <section class="todo">
+            <h2>To-Do List & Reminders 📝</h2>
+            <input type="text" id="task" placeholder="Enter task">
+            <input type="time" id="taskTime">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Stay mindful. Stay balanced. 🌿</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
